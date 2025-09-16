@@ -1,0 +1,14 @@
+let r = Number(valores[0]);
+let g = Number(valores[1]);
+let b = Number(valores[2]);
+
+if (
+  r >= 0 && r <= 255 &&
+  g >= 0 && g <= 255 &&
+  b >= 0 && b <= 255
+) {
+  let nuevoColor = { r, g, b };
+  crearColor(nuevoColor); // aquí lo guardas en tu estado
+} else {
+  setErros(true); // mostrar error si el color no es válido
+}
